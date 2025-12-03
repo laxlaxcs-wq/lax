@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    {% load static %}
+    <script src="{% static '/js/static.js'%}"></script>
+    <script type="text/javascript">
+        function dis()
+        {
+            var data=document.getElementById("t1").value;
+            var res=reverse(data);
+            document.getElementById("ans").innerHTML="Reverse text:"+res;
+        }
+
+    </script>
+</head>
+<body>
+    <h1>Reverse Text</h1>
+    <input type="text" id="t1" placeholder="Enter Text to the reversed">
+    <br>
+    <input type="button" onclick="dis()" value="reverse">
+    <br>
+    <div id="ans"></div>
+    
+</body>
+</html>
